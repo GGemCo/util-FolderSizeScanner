@@ -7,6 +7,14 @@
 
 ---
 
+# Preview
+
+폴더 용량을 다음과 같은 **트리 구조 형태로 확인할 수 있습니다.**
+
+![Main Screen](docs/images/screenshot1.png)
+
+---
+
 # Features
 
 ### 1. Folder Size Tree Viewer
